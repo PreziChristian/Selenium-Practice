@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-01T21:17:29 GMT" name="Default suite" finished-at="2025-12-01T21:18:40 GMT" duration-ms="70621">
+    <groups>
+    </groups>
+    <test started-at="2025-12-01T21:17:29 GMT" name="Default test" finished-at="2025-12-01T21:18:40 GMT" duration-ms="70621">
+      <class name="demo.Register">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:demo.Register@606e4010]" started-at="2025-12-01T21:17:29 GMT" name="openApp" finished-at="2025-12-01T21:18:09 GMT" duration-ms="39954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="clickOnRegister()[pri:1, instance:demo.Register@606e4010]" started-at="2025-12-01T21:18:09 GMT" name="clickOnRegister" finished-at="2025-12-01T21:18:13 GMT" duration-ms="3993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOnRegister -->
+        <test-method signature="clickOnSignup()[pri:2, instance:demo.Register@606e4010]" started-at="2025-12-01T21:18:13 GMT" name="clickOnSignup" finished-at="2025-12-01T21:18:16 GMT" duration-ms="3000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOnSignup -->
+        <test-method signature="fillDetails()[pri:3, instance:demo.Register@606e4010]" started-at="2025-12-01T21:18:16 GMT" name="fillDetails" finished-at="2025-12-01T21:18:17 GMT" duration-ms="1005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillDetails -->
+        <test-method signature="clickAgreement()[pri:4, instance:demo.Register@606e4010]" started-at="2025-12-01T21:18:17 GMT" name="clickAgreement" finished-at="2025-12-01T21:18:40 GMT" duration-ms="22263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAgreement -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:demo.Register@606e4010]" started-at="2025-12-01T21:18:40 GMT" name="closeApp" finished-at="2025-12-01T21:18:40 GMT" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- demo.Register -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
